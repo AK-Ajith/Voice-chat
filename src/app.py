@@ -40,4 +40,4 @@ def web():
 
     # Serve static files, for the frontend
     web_app.mount("/", StaticFiles(directory="/assets", html=True))
-    return web_app 
+    return web_app
